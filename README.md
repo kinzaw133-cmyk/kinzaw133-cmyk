@@ -1,4 +1,8 @@
-#  Hi, I'm Kinza Noor!
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Kinza Noor" />
+</p>
+
+---#  Hi, I'm Kinza Noor!
 
 ### Aspiring web Developer | AI Enthusiast 
 

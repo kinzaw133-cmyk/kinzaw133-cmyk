@@ -2,7 +2,7 @@
   <img src="./banner.png" width="100%" alt="Kinza Noor" />
 </p>
 
----#  Hi, I'm Kinza Noor!
+###  Hi, I'm Kinza Noor!
 
 ### Aspiring web Developer | AI Enthusiast 
 
